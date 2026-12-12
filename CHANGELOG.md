@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.3.1](https://github.com/onstash/total-recall/compare/total-recall-v0.3.0...total-recall-v0.3.1) (2026-12-12)
+
+
+### Bug Fixes
+
+* **oauth:** advertise offline_access for token renewal ([#4](https://github.com/onstash/total-recall/issues/4)) ([f4fb5a4](https://github.com/onstash/total-recall/commit/f4fb5a49c33eeb517e27c11be0d9592089c1e6c5))
+
 ## [0.3.0](https://github.com/onstash/total-recall/compare/total-recall-v0.2.4...total-recall-v0.3.0) (2026-11-13)
 
 
