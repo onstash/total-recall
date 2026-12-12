@@ -125,7 +125,9 @@ function protectedResourceMetadata(env: Env): Response {
     {
       resource: MCP_RESOURCE,
       authorization_servers: [authorizationServer(env)],
-      scopes_supported: MEMORY_SCOPES,
+      // MCP clients use discovery for registration and consent. Better Auth
+      // issues a refresh token only when the client requests offline_access.
+      scopes_supported: [...MEMORY_SCOPES, "offline_access"],
       bearer_methods_supported: ["header"],
     },
     {

@@ -75,7 +75,7 @@ test("publishes OAuth protected-resource metadata", async () => {
   assert.deepEqual(await response.json(), {
     resource: "https://total-recall.hastons.workers.dev/mcp",
     authorization_servers: ["https://life-os.example/api/auth"],
-    scopes_supported: ["total-recall.search", "total-recall.execute"],
+    scopes_supported: ["total-recall.search", "total-recall.execute", "offline_access"],
     bearer_methods_supported: ["header"],
   });
 });
