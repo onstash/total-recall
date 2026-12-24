@@ -6,6 +6,12 @@
   "vars": {
     "LIFE_OS_BASE_URL": "https://life-os-web.hastons.workers.dev",
   },
+  "observability": {
+    "logs": {
+      "enabled": true,
+      "invocation_logs": true,
+    },
+  },
   "services": [
     {
       "binding": "LIFE_OS",
